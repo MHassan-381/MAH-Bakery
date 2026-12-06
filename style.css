@@ -1,0 +1,381 @@
+/* =========================================
+   1. ELEMENT SELECTORS
+   ========================================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #241711; /* Dark Espresso Brown */
+    color: #ffffff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background-color: #1c110c;
+    border-bottom: 1px solid #3d281e;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #f3e9dc;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #d4af37; /* Gold Hover */
+}
+
+footer {
+    background-color: #1c110c;
+    padding: 40px 8% 20px;
+    border-top: 1px solid #3d281e;
+}
+
+/* =========================================
+   2. ID SELECTORS
+   ========================================= */
+#top-bar {
+    background-color: #140c08;
+    color: #d9c5b2;
+    text-align: center;
+    padding: 8px;
+    font-size: 13px;
+}
+
+#hero-section {
+    padding: 50px 8%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+#main-footer {
+    color: #d9c5b2;
+}
+
+/* =========================================
+   3. CLASS SELECTORS
+   ========================================= */
+/* Logo Styling */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-circle {
+    background-color: #8c6239;
+    color: white;
+    font-weight: bold;
+    padding: 10px 12px;
+    border-radius: 100%;
+    font-family: Georgia, serif;
+}
+
+.logo h2 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.logo small {
+    color: #c8a97e;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Hero Section Elements */
+.badge {
+    display: inline-block;
+    border: 1px solid #6e4e37;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #e6ccb2;
+    margin-bottom: 15px;
+}
+
+#hero-section h1 {
+    font-family: Georgia, serif;
+    font-size: 44px;
+    margin: 10px 0;
+}
+
+.hero-desc {
+    color: #d9c5b2;
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    box-shadow: 10px 10px;
+}
+
+.btn-gold {
+    background-color: #d4af37;
+    color: #1c110c !important;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+        box-shadow: 10px 10px;
+}
+
+.btn-gold:hover {
+    background-color: #e5c158;
+        box-shadow: 10px 10px;
+}
+
+.btn-outline {
+    border: 1px solid #8c6239;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+       box-shadow: 10px 10px;
+}
+
+.btn-outline:hover {
+    background-color: #3d281e;
+      box-shadow: 10px 10px;
+}
+
+.stats-row {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 40px;
+    border-top: 1px solid #3d281e;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+
+.stats-row h3 {
+    font-family: Georgia, serif;
+    margin: 0;
+    font-size: 24px;
+}
+
+.stats-row p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    color: #c8a97e;
+}
+
+/* House Signature Card */
+.signature-card {
+    background-color: #ffffff;
+    color: #241711;
+    border-radius: 15px;
+    overflow: hidden;
+    max-width: 550px;
+}
+
+.signature-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+       transform: translateY(-6px); /* Card thoda upar uthega */
+}
+
+.tag {
+    background-color: #f3e9dc;
+    color: #8c6239;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Light Cream Section (Products & Collections) */
+.cream-section {
+    background-color: #f8f3ec;
+    color: #241711;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.sub-heading {
+    color: #8c6239;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.section-desc {
+    color: #5c4738;
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+/* Cards Grid */
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    width: 300px;
+    text-align: left;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: 1px solid #eadfd3;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+   
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h3 {
+    font-family: Georgia, serif;
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.card-body p {
+    color: #5c4738;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+}
+
+.card-footer a {
+    color: #8c6239;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Contact Page Layout & Form */
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: left;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 280px;
+    background-color: #241711;
+    color: #f8f3ec;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.contact-info h3 {
+    font-family: Georgia, serif;
+    color: #d4af37;
+    margin-top: 0;
+}
+
+.contact-form {
+    flex: 1.5;
+    min-width: 300px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #eadfd3;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #241711;
+}
+
+.contact-form input, 
+.contact-form select, 
+.contact-form textarea {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+/* Footer Layout */
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-grid h3, .footer-grid h4 {
+    color: #d4af37;
+    font-family: Georgia, serif;
+}
+
+.footer-grid ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-grid ul li {
+    margin-bottom: 8px;
+}
+
+.footer-grid ul li a {
+    color: #d9c5b2;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    border-top: 1px solid #3d281e;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 13px;
+    color: #a38b78;
+}
